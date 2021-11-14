@@ -10,7 +10,6 @@ Key Words: Cryptocurrency, Bitcoin, Ethereum, Machine Learning
 ### Tools and Frameworks
 ## Cryptocurrency Price Predictor Application
 ### Tools and Frameworks
-
-
+### Visualization
 We're working on a project called "Cryptocurrency Price Predictor" to create an app that can forecast cryptocurrency values. The user will have access to a time-based forecast of the price of a chosen cryptocurrency thanks to an accurate forecasting system. We utilize Data Visualization to help people understand the data more clearly. Complex data is made more accessible, intelligible, and usable through data visualization. Users will be able to compare and comprehend the accuracy of the forecasts by looking at the cryptocurrency's time-based price prediction graph. With colors and lines, we want to make it easy for the user to make judgments. Our objective is to provide consumers with information that is both clear and efficient. The user will be able to simply track the graphical currency of the selected cryptocurrency in this manner. As a result, users will be able to use a bitcoin price estimator tool more effectively, allowing them to make more educated market judgments.
 # References
