@@ -35,6 +35,7 @@ Gated Recurrent Unit (GRU) is a model which is developed from LSTM. By adjusting
 
 
 ### Tools and Frameworks
+For this project, we decided to use the Python programming language for implementing machine learning algorithms. For the machine learning framework, we will use scikit-learn and/or Tensorflow.
 ## Cryptocurrency Price Predictor Application
 ### Tools and Frameworks
 ### Visualization
