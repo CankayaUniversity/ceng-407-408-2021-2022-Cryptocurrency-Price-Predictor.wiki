@@ -13,6 +13,9 @@ In this project, aforementioned machine learning algorithms will be tested  and 
 ## Machine Learning Models Comparison for Bitcoin Price Prediction
 This research paper [1] propose to discover the most efficient and highest accuracy model to predict Bitcoin prices from various machine learning algorithms. Datasets used are from 1-minute interval trading data on the Bitcoin exchange website named “Bitstamp”. The results show that learning based regression models: GRU and LSTM give the better result than Theil-Sen regression and Huber regression. GRU give the best results of MSE at 0.00002 and R2 at 0.992 or 99.2%. (Where Mean Squared Error (MSE) and R-Square (R2) are two of the most common metrics used to measure accuracy for continuous variables.) Whereas the calculated time that Huber regression use is much less than LSTM and GRU.
 
+## Deep Neural Networks for Cryptocurrencies Price Prediction
+This thesis [2] presents how neural networks, especially LSTM, are useful tools for trend predictions with high prediction accuracy. After explaining basics of recurrent neural networks as a nonlinear method for sequence learning, MLP, RNN, LSTM architectures and the deep learning methodology, the authors tune different hyper-parameters of the model with the trial-and-error methodology in order to obtain best prediction results. It is strongly emphasized that hyper-parameter tuning always improves the prediction accuracy of the model for all models. Overall, the topics covered in this paper guides our project greatly in the stage of literature review.
+
 # Proposed System
 The Cryptocurrency Price Predictor project will consist of two parts. The first part will be responsible predicting the cryptocurrency prices using machine learning, based on the dataset. The second part will be responsible for providing prediction information by means of data visualization on an application.
 ## Dataset
