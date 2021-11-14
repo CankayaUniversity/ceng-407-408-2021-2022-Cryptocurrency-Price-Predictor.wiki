@@ -33,6 +33,8 @@ LSTM is similar to RNN, with the distinction that RNN are supersets of MLP and L
 ### Gated Recurrent Unit (GRU)
 Gated Recurrent Unit (GRU) is a model which is developed from LSTM. By adjusting gates in LSTM to reset and update gates GRU achieves a less complex structure compared to LSTM. The reset gate is dictates the amount of previous state data that will be used with current input data and an the update gate dictates the amount of information which will be collected from the previous state.
 
+### Hidden Markov Models (HMM)
+Hidden Markov Models (HMM) generate a sequence of observations using a sequence of internal hidden state. HMM are most commonly used to model time series data. This model is most commonly used in biological series but they can find applications in forecasting cryptocurrency prices as well. [3]
 
 ### Tools and Frameworks
 For this project, we decided to use the Python programming language for implementing machine learning algorithms. For the machine learning framework, we will use scikit-learn and/or Tensorflow.
