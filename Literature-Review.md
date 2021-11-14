@@ -16,6 +16,9 @@ This research paper [1] propose to discover the most efficient and highest accur
 ## Deep Neural Networks for Cryptocurrencies Price Prediction
 This thesis [2] presents how neural networks, especially LSTM, are useful tools for trend predictions with high prediction accuracy. After explaining basics of recurrent neural networks as a nonlinear method for sequence learning, MLP, RNN, LSTM architectures and the deep learning methodology, the authors tune different hyper-parameters of the model with the trial-and-error methodology in order to obtain best prediction results. It is strongly emphasized that hyper-parameter tuning always improves the prediction accuracy of the model for all models. Overall, the topics covered in this paper guides our project greatly in the stage of literature review.
 
+## Forecasting Bitcoin Prices
+This thesis [3] presents the accuracy performance comparison of two Bitcoin price prediction algorithms namely as ARIMA and LSTM forecasts for a daily time-series of bitcoin prices. The author states that LSTM predictions have better precision with respect to the ARIMA model.
+
 # Proposed System
 The Cryptocurrency Price Predictor project will consist of two parts. The first part will be responsible predicting the cryptocurrency prices using machine learning, based on the dataset. The second part will be responsible for providing prediction information by means of data visualization on an application.
 ## Dataset
