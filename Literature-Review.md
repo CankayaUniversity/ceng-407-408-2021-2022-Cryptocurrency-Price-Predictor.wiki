@@ -16,7 +16,7 @@ This research paper [1] propose to discover the most efficient and highest accur
 # Proposed System
 The Cryptocurrency Price Predictor project will consist of two parts. The first part will be responsible predicting the cryptocurrency prices using machine learning, based on the dataset. The second part will be responsible for providing prediction information by means of data visualization on an application.
 ## Dataset
-The primary dataset consists of the price of Bitcoin sampled for the time period of Jan 2012 to December March 2021, with minute-to-minute updates of OHLC (Open, High, Low, Close), Volume in BTC and indicated currency, and weighted bitcoin price.
+The primary dataset consists of the price of Bitcoin sampled for the time period of Jan 2012 to December March 2021, with minute-to-minute updates of OHLC (Open, High, Low, Close), Volume in BTC and indicated currency, and weighted bitcoin price. The dataset is provided in .csv format.
 ## Cryptocurrency Price Prediction
 ### Tools and Frameworks
 ## Cryptocurrency Price Predictor Application
