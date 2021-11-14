@@ -1,3 +1,3 @@
 * [Home](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki)
-* Project Work Plan
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki/Project-Work-Plan)
 * [Literature Survey](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki/Literature-Survey)
