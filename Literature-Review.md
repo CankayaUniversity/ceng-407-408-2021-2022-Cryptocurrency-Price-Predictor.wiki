@@ -34,3 +34,5 @@ The primary dataset consists of the price of Bitcoin sampled for the time period
 
 # References
 [1] Phaladisailoed, T., & Numnonda, T. (2018, July). Machine learning models comparison for bitcoin price prediction. In 2018 10th International Conference on Information Technology and Electrical Engineering (ICITEE) (pp. 506-511). IEEE.
+[2] Spilak, Bruno. (2018). Deep Neural Networks for Cryptocurrencies Price prediction. 
+[3] FORECASTING BITCOIN PRICES, João Filipe Batista Mendes. FORECASTING BITCOIN PRICES. Repositório do ISCTE-IUL. https://repositorio.iscte-iul.pt/bitstream/10071/19724/1/Master_Joao_Batista_Mendes.pdf
