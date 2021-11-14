@@ -29,6 +29,9 @@ This section covers the models, tools and frameworks which will be used for pred
 ### Long Short-Term Memory (LSTM)
 LSTM is similar to RNN, with the distinction that RNN are supersets of MLP and LSTM are supersets of recurrently connected subnets also known as memory blocks. LSTM networks remember information for long periods of time to avoid the long-term dependency problem therefore they are the most used  neural network model for sequence learning. The cell state and hidden state collect and send data to be processed in the next state where input-output and forget gates pass the data depending on priority.
 
+### Gated Recurrent Unit (GRU)
+Gated Recurrent Unit (GRU) is a model which is developed from LSTM. By adjusting gates in LSTM to reset and update gates GRU achieves a less complex structure compared to LSTM. The reset gate is dictates the amount of previous state data that will be used with current input data and an the update gate dictates the amount of information which will be collected from the previous state.
+
 
 ### Tools and Frameworks
 ## Cryptocurrency Price Predictor Application
