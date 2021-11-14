@@ -45,9 +45,40 @@ For this project, we decided to use the Python programming language for implemen
 
  For data visualization, we will utilize the Recat.js package.React.js is an open-source javascript library that is simple to use. React and React-Native may also be used to create mobile apps.React.js is a multi-purpose library. It saves time, it's a fantasy mobile app, it's high, and it's unemployed. It is faster and has a more current user base. This is how we decided on this library for data visualization.
 
+### Flutter
+Flutter is a cross-platform framework that aims at developing high-performance mobile applications. Flutter is publicly released at 2016 by Google. Not only can Flutter applications run on Android and iOS, but also Fuschia, Google’s next generation operating system, chooses Flutter as its application-level framework.
+
+Flutter is unique. Rather than utilizing web views or relying on the device’s OEM widgets, Flutter renders every view components using its own high-performance rendering engine. This nature provides possibility to build applications that are as high-performance as native applications can be. Architecture wise, the engine’s C/C++ code is compiled with Android’s NDK and LLVM on iOS respectively, and any Dart code is AOT-compiled into native code during compilation [4].
+
+Flutter supports stateful hot-reload while developing, which is considered as a major factor to boost development cycle. Stateful hot-reload is essentially implemented by injecting updated source code into the running Dart VM without changing the inner structure of the application, thus all transitions and actions of the application will be preserved after hot-reloading .
+
+### Dart
+In Flutter, all applications are written with Dart. Dart is a programming language that is developed and maintained by Google. It is widely used inside of Google and it has been proved to have the capability to develop massive web applications, such as AdWords.
+
+Dart was originally developed as a replacement and successor of JavaScript. Thus, it implements most of the important characteristics of JavaScript’s next standard (ES7), such as keywords “async” and “await”. However, in order to attract developers that are not familiar with JavaScript, Dart has a Java-like syntax
+
+Akin to other systems that utilize reactive views, Flutter application refreshes the view tree on every new frame. This behaviour leads to a drawback that many objects, which may live for only one frame, will be created. Dart, as a modern programming language, is optimized to handle this scenario in memory level with the help of “Generational Garbage Collection” [5].
+
+### Widget
+Widgets are the most important elements in a Flutter application. Widgets need to be attractive and reasonable because user see and feel them directly. Widgets do not only control and affect how the views behave, but also handle and respond to the user’s action. Thus, it is crucial that Widgets need to perform fast, including rendering and animating.
+
+Instead of reusing the OEM widgets, just as what React Native does, Flutter team decides to provide its own widgets This means Flutter, as a platform, gets to decide when and how the widgets are rendered. In a way, Flutter moves the widgets and the renderer from system level into the application itself, which allows them to be more customizable and extensible [6]. However, having the widgets and renderer within the application makes the size of application larger.
+
 # References
 [1] Phaladisailoed, T., & Numnonda, T. (2018, July). Machine learning models comparison for bitcoin price prediction. In 2018 10th International Conference on Information Technology and Electrical Engineering (ICITEE) (pp. 506-511). IEEE.
 
 [2] Spilak, Bruno. (2018). Deep Neural Networks for Cryptocurrencies Price prediction. 
 
 [3] FORECASTING BITCOIN PRICES, João Filipe Batista Mendes. FORECASTING BITCOIN PRICES. Repositório do ISCTE-IUL. https://repositorio.iscte-iul.pt/bitstream/10071/19724/1/Master_Joao_Batista_Mendes.pdf
+
+[4] Flutter FAQ 
+URL:https://github.com/hemanthrajv/fludex 
+Accessed March 03, 2018
+
+[5] Allocation Profile 
+URL:https://dart-lang.github.io/observatory/allocation-profile.html
+Accessed September 03, 2017
+
+[6] What’s Revolutionary about Flutter
+URL:https://hackernoon.com/whats-revolutionary-about-flutter-946915b09514
+Accessed September 03, 2017
