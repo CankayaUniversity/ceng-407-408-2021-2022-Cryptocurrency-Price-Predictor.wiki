@@ -10,6 +10,9 @@ Prediction of stock prices to maximize investment return holds an important plac
 In this project, aforementioned machine learning algorithms will be tested  and compared using Coinmarketcap and Kaggle Cryptocurrency datasets using libraries such as Scikit-learn, Tensorflow and Keras. Ensamble methods, which is a machine learning technique that aims to utilize numerous base models to obtain an optimal prediction model, will also be studied. After determining their advantages and disadvantages in a volatile market such as the cryptocurrency market, an application will be developed using Flutter and React.js tools which have powerful data visualization capabilities. This mobile and/or web application will allow user to see cryptocurrency price predictions and estimated prediction accuracy. Proposed methods and system will be tested using evaluation methods such as precision parameter, confusion matrix, autocorrelation function, augmented Dickey-Fuller test for machine learning algorithms and usability testing methods for the developed application. As a result, proposed system will help users make more informed decisions concerning the volatile cryptocurrency market.
 
 # Related Work
+## Machine Learning Models Comparison for Bitcoin Price Prediction
+This research paper[1] propose to discover the most efficient and highest accuracy model to predict Bitcoin prices from various machine learning algorithms. Datasets used are from 1-minute interval trading data on the Bitcoin exchange website named “Bitstamp”. The results show that learning based regression models: GRU and LSTM give the better result than Theil-Sen regression and Huber regression. GRU give the best results of MSE at 0.00002 and R2 at 0.992 or 99.2%. (Where Mean Squared Error (MSE) and R-Square (R2) are two of the most common metrics used to measure accuracy for continuous variables.) Whereas the calculated time that Huber regression use is much less than LSTM and GRU.
+
 # Proposed System
 ## Dataset
 ## Cryptocurrency Price Prediction
@@ -22,3 +25,4 @@ In this project, aforementioned machine learning algorithms will be tested  and 
  For data visualization, we will utilize the Recat.js package.React.js is an open-source javascript library that is simple to use. React and React-Native may also be used to create mobile apps.React.js is a multi-purpose library. It saves time, it's a fantasy mobile app, it's high, and it's unemployed. It is faster and has a more current user base. This is how we decided on this library for data visualization.
 
 # References
+[1] Phaladisailoed, T., & Numnonda, T. (2018, July). Machine learning models comparison for bitcoin price prediction. In 2018 10th International Conference on Information Technology and Electrical Engineering (ICITEE) (pp. 506-511). IEEE.
