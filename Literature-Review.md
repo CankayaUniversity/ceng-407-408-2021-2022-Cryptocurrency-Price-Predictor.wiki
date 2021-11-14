@@ -24,6 +24,12 @@ The Cryptocurrency Price Predictor project will consist of two parts. The first 
 ## Dataset
 The primary dataset consists of the price of Bitcoin sampled for the time period of Jan 2012 to December March 2021, with minute-to-minute updates of OHLC (Open, High, Low, Close), Volume in BTC and indicated currency, and weighted bitcoin price. The dataset is provided in .csv format.
 ## Cryptocurrency Price Prediction
+This section covers the models, tools and frameworks which will be used for predicting cryptocurrency prices.
+
+### Long Short-Term Memory (LSTM)
+LSTM is similar to RNN, with the distinction that RNN are supersets of MLP and LSTM are supersets of recurrently connected subnets also known as memory blocks. LSTM networks remember information for long periods of time to avoid the long-term dependency problem therefore they are the most used  neural network model for sequence learning. The cell state and hidden state collect and send data to be processed in the next state where input-output and forget gates pass the data depending on priority.
+
+
 ### Tools and Frameworks
 ## Cryptocurrency Price Predictor Application
 ### Tools and Frameworks
