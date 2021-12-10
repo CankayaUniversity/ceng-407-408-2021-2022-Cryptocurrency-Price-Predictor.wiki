@@ -6,27 +6,27 @@ This software system will be a Cryptocurrency Price Predictor System for potenti
 The platform will be implemented on a web application and a native android application to predict cryptocoin prices using time series forecasting algorithms namely as Recurrent Neural Network (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Hidden Markov Models (HMM).
 # Overview
 This document obeys the requirements stated in IEEE Std 1016-2009, IEEE Recommended Practice for Software Requirements Specifications.
-#Interface Requirements
-##User Interface
+# Interface Requirements
+## User Interface
 There will be two different user interfaces for different types of users. The types are the administrator and standard user.
 
 In standard user interface type, the user will be able to see the value movements of the cryptocurrency they want. Users can manage their subscriptions and create new subscriptions. He/She will be able to determine the time range of crypto currency movements. Users will be able to compare cryptocurrency charts and add various metrics. Also users will be able to set alarms and reminders for the values of the cryptocurrencies it subscribes to.
 
 Users with admin authority can only see the membership information of standard users in the interface that is specific to admin authority. Admins can also update the subscription fees for cryptocurrencies. Admins can stop predictions and subscriptions of any cryptocurrency when there is a problem. Admins can also prepare and publish announcements.
 
-##Hardware Interfaces
+## Hardware Interfaces
 Users do not need high hardware to run this program, because all predict operations will be done by the server and the application. Users only need a hardware that can connect to the internet.
 
 For the server and application, a CUDA capable GPU is needed to make predictions as quickly as possible.
 
-##Software Interfaces
-###Server Side
+## Software Interfaces
+### Server Side
 The background data must be updated and quickly obtained from a provider and given to the model. The results of the model should be graphed together with the visualization tool and reflected in the application.
 
-###Client Side
+### Client Side
 The web and mobile application developed will be accessible over any browsers that run on any OS, supporting at least HTML version 5 and having Java enabled.
 
-##Communication Interface
+## Communication Interface
 The default communication protocol for data transmission between server and the client is Transmission Control Protocol/ Internet Protocol (TCP/IP). At the upper-level HyperText Transfer Protocol (HTTP, default port=80) will be used for communication between the web server and client.
 # Functional Requirements
 ## Main Page
