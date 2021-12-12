@@ -4,11 +4,15 @@ The purpose of this document is to describe the application which is called Cryp
 ## Scope
 This software system will be a Cryptocurrency Price Predictor System for potential investors who may gain insight on a future price of a selected cryptocurrency generated using machine learning algorithms. This system will be designed to try and maximize the return on investment (ROI) by providing a platform which has enhanced visualization services. 
 The platform will be implemented on a web application and a native android application to predict cryptocoin prices using time series forecasting algorithms namely as Recurrent Neural Network (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Hidden Markov Models (HMM).
+# General Description
+## Glossary
 ## User Characteristic
 ### Users
 Users must have a browser installed on their personal computer (PC) or another smart device with a browser in order to utilize the Cryptocurrency Price Predictor platform as a web application. The application must be mobile-friendly. It must be able to connect to devices running the Android or iOS operating systems in order to do so. In order to utilize the applications, users must have internet connectivity and other essential gadgets. The ability to use a web browser is required of all users.
 ### Admin
 The administrator must have a browser on a personal computer (PC) or another smart device with a browser to use the Cryptocurrency Price Predictor platform as a web application. The program should be accessible via a mobile device for administrators. It must be able to connect to devices running on the Android or iOS operating systems in order to accomplish this. The administrator must have internet connectivity as well as the other devices needed to run the applications. A web browser is required of the administrator.
+## Product Perspective
+The app will use a web-based app or/and an iOS mobile app, and an Android mobile app. The application runs in the latest version of Chrome or Firefox browser on Windows, Linux, and Mac. In addition, access will be provided from mobile devices. So, it will be compatible with İOS and Androids. These applications will connect to a REST API built with .NET Core to store and retrieve data from a Microsoft SQL database.
 # Overview
 This document obeys the requirements stated in IEEE Std 1016-2009, IEEE Recommended Practice for Software Requirements Specifications.
 # Interface Requirements
