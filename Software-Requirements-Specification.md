@@ -6,6 +6,17 @@ This software system will be a Cryptocurrency Price Predictor System for potenti
 The platform will be implemented on a web application and a native android application to predict cryptocoin prices using time series forecasting algorithms namely as Recurrent Neural Network (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Hidden Markov Models (HMM).
 # General Description
 ## Glossary
+| Term | Definition |
+| --- | --- |
+| API | Application Programming Interface |
+| CUDA | Compute Unified Device Architecture |
+| GPU | Graphics Processing Unit |
+| HTML | Hypertext Markup Language |
+| IEEE | Institute of Electrical and Electronics Engineers |
+| ML | Machine Learning |
+| OS | Operating System |
+| SQL | Structured Query Language |
+
 ## User Characteristic
 ### Users
 Users must have a browser installed on their personal computer (PC) or another smart device with a browser in order to utilize the Cryptocurrency Price Predictor platform as a web application. The application must be mobile-friendly. It must be able to connect to devices running the Android or iOS operating systems in order to do so. In order to utilize the applications, users must have internet connectivity and other essential gadgets. The ability to use a web browser is required of all users.
