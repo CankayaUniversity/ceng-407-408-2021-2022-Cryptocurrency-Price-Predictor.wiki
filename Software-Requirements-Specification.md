@@ -50,3 +50,4 @@ This page uses visualization tools to provide time versus predicted price graph 
 This page allows registered users create threads about specified cryptocoin and which the users can share their comments and insights. The comments may be upvoted/downvoted or replied. Highest upvoted comments will be displayed at the top of the thread.
 ## Profile Page
 The profile page will display account information such as name and e-mail. In addition to this user can create and manage collections which contains their favorite/selected cryptocoins. 
+
