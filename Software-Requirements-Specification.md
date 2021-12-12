@@ -15,6 +15,7 @@ The platform will be implemented on a web application and a native android appli
 | IEEE | Institute of Electrical and Electronics Engineers |
 | ML | Machine Learning |
 | OS | Operating System |
+| REST | Representational State Transfer |
 | SQL | Structured Query Language |
 
 ## User Characteristic
