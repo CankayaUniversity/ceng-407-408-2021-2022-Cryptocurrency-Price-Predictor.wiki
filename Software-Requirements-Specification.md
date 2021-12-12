@@ -8,7 +8,7 @@ The platform will be implemented on a web application and a native android appli
 ## Glossary
 ## User Characteristic
 ### Users
-Users must have a browser installed on their personal computer (PC) or another smart device with a browser in order to utilize the Cryptocurrency Price Predictor platform as a web application. The application must be mobile-friendly. It must be able to connect to devices running the Android or iOS operating systems in order to do so. In order to utilize the applications, users must have internet connectivity and other essential gadgets. The ability to use a web browser is required of all users.
+Users must have a browser installed on their personal computer (PC) or another smart device with a browser in order to utilize the Cryptocurrency Price Predictor platform as a web application. The application must be mobile-friendly. It must be able to connect to devices running the Android or IOS operating systems in order to do so. In order to utilize the applications, users must have internet connectivity and other essential gadgets. The ability to use a web browser is required of all users.
 ### Admin
 The administrator must have a browser on a personal computer (PC) or another smart device with a browser to use the Cryptocurrency Price Predictor platform as a web application. The program should be accessible via a mobile device for administrators. It must be able to connect to devices running on the Android or iOS operating systems in order to accomplish this. The administrator must have internet connectivity as well as the other devices needed to run the applications. A web browser is required of the administrator.
 ## Product Perspective
