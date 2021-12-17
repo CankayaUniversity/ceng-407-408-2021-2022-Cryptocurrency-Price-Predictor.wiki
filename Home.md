@@ -10,3 +10,5 @@ Prof. Dr. Hasan OĞUL
 
 ## Project Description
 The aim of "Cryptocurrency Price Predictor" project is to design an application which can predict cryptocurrency prices using machine learning algorithms. Different machine learning algorithms and hybrid models will be studied to develop an accurate prediction algorithm. Afterwards, a mobile and/or a web application will be developed to provide prediction information by means of data visualization. Application user will be able to see the time-based price prediction graph of a selected cryptocurrency as well as the prediction’s accuracy. As a result, this project aims to yield a cryptocurrency price predictor application which can help users make more informed decisions concerning the market.
+
+# [Project Web Page](https://cryptcurrencypredict.wixsite.com/home)
