@@ -14,12 +14,12 @@ GRU	Gated Recurrent Unit
 HMM	Hidden Markov Models
 GUI	Graphical User Interface
 ## Overview
-“Design Considerations” section covers the tools used for this project and explains the motive behind their selection.
-“Architecture” section presents software and hardware architecture diagrams which describes the project.
-“System Interfaces” section gives information about the database and application framework. 
-“User Interface Design” section presents figures and comments about GUI design used in the project.
-“Process Design” section explains use cases and sequence diagrams for each type of user.
-“Database Design” section presents an ER diagram of the database and table of field explanations which gives a more detailed information about the database relations used in this project. 
+* “Design Considerations” section covers the tools used for this project and explains the motive behind their selection.
+* “Architecture” section presents software and hardware architecture diagrams which describes the project.
+* “System Interfaces” section gives information about the database and application framework. 
+* “User Interface Design” section presents figures and comments about GUI design used in the project.
+* “Process Design” section explains use cases and sequence diagrams for each type of user.
+* “Database Design” section presents an ER diagram of the database and table of field explanations which gives a more detailed information about the database relations used in this project. 
 
 
 # 2. System Overview
