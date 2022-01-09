@@ -6,13 +6,24 @@ The purpose of this document is to describe the Cryptocurrency Price Predictor S
 The scope of this document is to provide in-depth details about the essential components of the Cryptocurrency Price Predictor System. This documents consists of Cryptocurrency Price Predictor System design principles and its specifications, application functionalities and meanings. This document will adhere to definitions declared in SRS document.
 
 ## Glossary
-ROI	Return On Investment
-ML	Machine Learning
-RNN	Recurrent Neural Network
-LSTM	Long Short-Term Memory
-GRU	Gated Recurrent Unit
-HMM	Hidden Markov Models
-GUI	Graphical User Interface
+| Term | Definition |
+| --- | --- |
+| ROI | Return On Investment |
+| RNN | Recurrent Neural Network |
+| LSTM | Long Short-Term Memory |
+| GRU | Gated Recurrent Unit |
+| HMM | Hidden Markov Models |
+| GUI | Graphical User Interface |
+| API | Application Programming Interface |
+| CUDA | Compute Unified Device Architecture |
+| GPU | Graphics Processing Unit |
+| HTML | Hypertext Markup Language |
+| IEEE | Institute of Electrical and Electronics Engineers |
+| ML | Machine Learning |
+| OS | Operating System |
+| REST | Representational State Transfer |
+| SQL | Structured Query Language |
+
 ## Overview
 * “Design Considerations” section covers the tools used for this project and explains the motive behind their selection.
 * “Architecture” section presents software and hardware architecture diagrams which describes the project.
