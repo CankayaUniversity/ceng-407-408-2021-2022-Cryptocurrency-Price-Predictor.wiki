@@ -1,7 +1,25 @@
 # 1. Introduction
 ## Purpose
-The purpose of this document is to describe the application which is called CryptoCast. This application aims to provide time series forecasting for a selected cryptocurrency. This application has been prepared for users who want to get information about predicted future prices of cryptocoins. The user will be able to register and build profile in which they can track multiple types of cryptocoins.
+The purpose of this document is to describe the Cryptocurrency Price Predictor System application which is named “CryptoCast”. Main purpose of this application is to provide time series forecasting for a selected cryptocurrency. Therefore, “CryptoCast” application is developed for users who want to get predicted price information about of cryptocoins. The user will also be able to register and build profile in which they can track multiple types of cryptocoins and discuss topics based on the current cryptocoin market.
 
 ## Scope
-This software system will be a Cryptocurrency Price Predictor System for potential investors who may gain insight on a future price of a selected cryptocurrency generated using machine learning algorithms. This system will be designed to try and maximize the return on investment (ROI) by providing a platform which has enhanced visualization services. The platform will be implemented on a web application and a native android application to predict cryptocoin prices using time series forecasting algorithms namely as Recurrent Neural Network (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Hidden Markov Models (HMM).
+The scope of this document is to provide in-depth details about the essential components of the Cryptocurrency Price Predictor System. This documents consists of Cryptocurrency Price Predictor System design principles and its specifications, application functionalities and meanings. This document will adhere to definitions declared in SRS document.
+
+##Glossary
+ROI	Return On Investment
+ML	Machine Learning
+RNN	Recurrent Neural Network
+LSTM	Long Short-Term Memory
+GRU	Gated Recurrent Unit
+HMM	Hidden Markov Models
+GUI	Graphical User Interface
+##Overview
+“Design Considerations” section covers the tools used for this project and explains the motive behind their selection.
+“Architecture” section presents software and hardware architecture diagrams which describes the project.
+“System Interfaces” section gives information about the database and application framework. 
+“User Interface Design” section presents figures and comments about GUI design used in the project.
+“Process Design” section explains use cases and sequence diagrams for each type of user.
+“Database Design” section presents an ER diagram of the database and table of field explanations which gives a more detailed information about the database relations used in this project. 
+
+
 # 2. System Overview
