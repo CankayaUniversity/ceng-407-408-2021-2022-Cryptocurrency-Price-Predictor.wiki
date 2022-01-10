@@ -79,5 +79,8 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 # Process Design
 ## Use Cases
 ### Administrator Use Cases:
-
+| First Header  |
+| ------------- |
+| Content Cell  | 
+| Content Cell  | 
 
