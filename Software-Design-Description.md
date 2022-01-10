@@ -63,7 +63,10 @@ The scope of this document is to provide in-depth details about the essential co
 There is no constriction.
 ## Assumptions and Dependencies
 There is no system for CryptoCast design.
-# 2. System Overview
+# 4. System Interfaces
+To store and retrieve data from a Microsoft SQL database, the system will connect to a REST API created with.NET Core. Transmission Control Protocol/Internet Protocol (TCP/IP) is the default communication protocol for data transmission between the server and the client. HyperText Transfer Protocol (HTTP, default port=80) will be used for communication between the web server and the client at the highest level. At least HTML version 5 is required, as well as Java.
+## External System Interfaces
+There are no external system interfaces needed.
 
 
 
