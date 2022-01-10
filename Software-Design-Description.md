@@ -76,4 +76,23 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 ### Coin Discussion Page
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Total number of members and online members are displayed under Coin Discussion Page header. Username and Post title is shown below Posts header for each post in a preview form. Each preview has a upvote and downvote counter which other users can vote on and a tag that categorizes each post such as “News” or “Discussion”.  Lastly there is a "<" button which the users can click to be directed to the Main page.
 
+# Process Design
+## Use Cases
+### Administrator Use Cases:
+| Use Case Name: Manage Users|
+| Use Case Number: 1  |
+| Actors: Administrator |
+| Overview: This use case captures the process of creating, deleting, and managing users within the system. |
+| Typical Flow Description:
+1. After the registration is completed, the Administrator approves the registrations through the system. 
+2. The Administrator can give users specific permissions and prohibitions.
+3. The Administrator can delete user. 
+4. A confirmation e-mail is sent to user by the system. |
+| Precondition: 
+1. The User must not use an existing account email. |
+| Postcondition: 
+1. A confirmation e-mail is sent to user by the system. |
+| Alternative Flow Description: 
+1. The user can not register the system.
+2. The administrator can create user. |
 
