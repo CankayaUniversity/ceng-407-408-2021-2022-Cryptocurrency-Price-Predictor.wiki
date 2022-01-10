@@ -69,3 +69,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 ### Coin Summary Page
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Coin Summary Page is only accessible to Registered users and it is very similar to Main page design in the sense that there can be a number of box designs which contain Current Value, Predicted Value and Combined Current/Predicted Value Graph for any selected cryptocurrency. Each value display and graph show dates which are clickable buttons that can be set to hours, days and weeks if desired. These box designs are also expandable, by clicking “+Add Widget” button, the user can choose to personalize their selected cryptocurrency box by adding features such as prediction accuracy or Actual vs. Predicted Price Overlay Graph. Lastly there is a "<" button which the users can click to be directed to the Main page.
 
+### Coin Discussion Page
+The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Total number of members and online members are displayed under Coin Discussion Page header. Username and Post title is shown below Posts header for each post in a preview form. Each preview has a upvote and downvote counter which other users can vote on and a tag that categorizes each post such as “News” or “Discussion”.  Lastly there is a "<" button which the users can click to be directed to the Main page.
+
+
