@@ -51,7 +51,7 @@ Cryptocurrency Price Predictor System is a mobile-based cryptocurrency price pre
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Guest and Registered users see this page first. There are three box designs which contain Current Value, Predicted Value and Combined Current/Predicted Value Graph for three of the most popular cryptocoins such as Bitcoin, Etherium and XRP. Each value display and graph show dates which are clickable buttons that can be set to hours, days and weeks if desired. Lastly, there is a "≡" button which the users can click to be redirected to Login, Register, Coin Summary, and Profile pages. 
 
 ### Login Page
-![Figure 5.1 Login Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Login%20Page.png)
+![Figure 5.1 Login Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Login%20Page.png =450x90)
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Registered users can log in to Cryptocurrency Price Predictor System using a username and password. There are two text input areas for username and password and a button to log in. There are also two other buttons which the Registered user can click to be directed to Password Reset page if they forgot their password and Guest user can click to be directed to Register Page if they want to create an account. Lastly, there is a "<" button which the users can click to be directed to the Main page. 
 
 ### Password Reset Page
