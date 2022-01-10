@@ -37,8 +37,11 @@ The scope of this document is to provide in-depth details about the essential co
 • The data is separated into time intervals ranging from one hour to one month.
 
 • Each sample of data will be saved in the database.
+
 • The data is available in.csv format.
+
 • Using libraries such as Scikit-learn, Tensorflow, and Keras, machine learning methods will be evaluated and compared using Coinmarketcap and Kaggle Cryptocurrency datasets.
+
 • Ensamble techniques will be investigated, which is a machine learning methodology that seeks to use many base models to build an ideal prediction model.
 
 • If there is an issue, administrators can halt any cryptocurrency projections.
