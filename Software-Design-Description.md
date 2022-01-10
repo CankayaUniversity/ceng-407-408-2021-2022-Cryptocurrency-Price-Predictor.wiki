@@ -32,7 +32,7 @@ The scope of this document is to provide in-depth details about the essential co
 * “Process Design” section explains use cases and sequence diagrams for each type of user.
 * “Database Design” section presents an ER diagram of the database and table of field explanations which gives a more detailed information about the database relations used in this project. 
 
-# 1. Design Considerations
+# 2. Design Considerations
 ## Approach
 • The data is separated into time intervals ranging from one hour to one month.
 
