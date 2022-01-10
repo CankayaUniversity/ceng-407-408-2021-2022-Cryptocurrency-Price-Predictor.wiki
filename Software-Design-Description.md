@@ -31,14 +31,15 @@ The scope of this document is to provide in-depth details about the essential co
 * “User Interface Design” section presents figures and comments about GUI design used in the project.
 * “Process Design” section explains use cases and sequence diagrams for each type of user.
 * “Database Design” section presents an ER diagram of the database and table of field explanations which gives a more detailed information about the database relations used in this project. 
+
 # 1. Design Considerations
-##Approach
+## Approach
 • The data is separated into time intervals ranging from one hour to one month.
 
 • Each sample of data will be saved in the database.
 • The data is available in.csv format.
 • Using libraries such as Scikit-learn, Tensorflow, and Keras, machine learning methods will be evaluated and compared using Coinmarketcap and Kaggle Cryptocurrency datasets.
-• Ensamble techniques will be investigated, which is a machine learning methodology that seeks to use many base models to build an ideal prediction model..
+• Ensamble techniques will be investigated, which is a machine learning methodology that seeks to use many base models to build an ideal prediction model.
 
 • If there is an issue, administrators can halt any cryptocurrency projections.
 
@@ -48,7 +49,7 @@ The scope of this document is to provide in-depth details about the essential co
 
 • A anticipated price chart of the selected currency vs time is generated using visualization tools. The user may see the actual price and the previously anticipated price as an overlay graph to see how accurate the forecast was.
 • For the created application, evaluation methods such as accuracy parameter, confusion matrix, autocorrelation function, enhanced Dickey-Fuller test for machine learning algorithms, and usability testing methods will be used to test the proposed methods and systems.
-##Tools Used
+## Tools Used
 •	The system will use time series forecasting methods such as Recurrent Neural Networks (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Hidden Markov Models to anticipate utilizing a web application and a native Android application (HMM).
 
 •	A CUDA competent GPU is required for the server and application to produce predictions as rapidly as feasible.
@@ -58,9 +59,9 @@ The scope of this document is to provide in-depth details about the essential co
 •	TCP/IP stands for Transmission Control Protocol/Internet Protocol. HyperText Transfer Protocol (HTTP, default port=80) will be used for communication between the web server and the client at the highest level.
 
 •	We'll use the Recat.js library for data visualization.
-##Constraints
+## Constraints
 There is no constriction.
-##Assumptions and Dependencies
+## Assumptions and Dependencies
 There is no system for CryptoCast design.
 # 2. System Overview
 
