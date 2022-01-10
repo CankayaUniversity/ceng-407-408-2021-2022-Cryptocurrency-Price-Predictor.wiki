@@ -84,10 +84,10 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | Use Case Number: | 1 | 
 | Actors: | Administrator | 
 | Overview: | This use case captures the process of creating, deleting, and managing users within the system. | 
-| Typical Flow Description:  | * After the registration is completed, the Administrator approves the registrations through the system. 
- * The Administrator can give users specific permissions and prohibitions.
- * The Administrator can delete user.
- * A confirmation e-mail is sent to user by the system. |
+| Typical Flow Description:  | * After the registration is completed, the Administrator approves the registrations through the system.
+The Administrator can give users specific permissions and prohibitions.
+The Administrator can delete user.
+A confirmation e-mail is sent to user by the system. |
 | Precondition: | 1. The User must not use an existing account email. |
 | Postcondition: | 1. A confirmation e-mail is sent to user by the system. |  
 | Alternative Flow Description: | * The user can not register the system.
