@@ -87,42 +87,50 @@ Cryptocurrency Price Predictor System is a mobile-based cryptocurrency price pre
 ### Main Page
 ![Figure 5.1 Main Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Login%20Page.png)
 * Figure 5.1 Main Page
+
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Guest and Registered users see this page first. There are three box designs which contain Current Value, Predicted Value and Combined Current/Predicted Value Graph for three of the most popular cryptocoins such as Bitcoin, Etherium and XRP. Each value display and graph show dates which are clickable buttons that can be set to hours, days and weeks if desired. Lastly, there is a "≡" button which the users can click to be redirected to Login, Register, Coin Summary, and Profile pages. 
 
 ### Login Page
 ![Figure 5.2 Login Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Login%20Page.png)
 * Figure 5.2 LoginPage
+
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Registered users can log in to Cryptocurrency Price Predictor System using a username and password. There are two text input areas for username and password and a button to log in. There are also two other buttons which the Registered user can click to be directed to Password Reset page if they forgot their password and Guest user can click to be directed to Register Page if they want to create an account. Lastly, there is a "<" button which the users can click to be directed to the Main page. 
 
 ### Password Reset Page
 ![Figure 5.3 Password Reset Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Password%20Reset%20Page.png)
 * Figure 5.3 Password Reset Page
+
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Password Reset page is designed for Registered users who do not have access to their Profile page. There is one text input area for username or email and a button to submit input which sends a password reset link to registered email. There is also one other button which the Guest user can click to be directed to Register Page if they want to create an account. Lastly, there is a "<" button which the users can click to be directed to the Main page. 
 
 ### Change Password Page
 ![Figure 5.4 Change Password Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Change%20Password%20Page.png)
 * Figure 5.4 Change Password Page
+
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Change Password Reset page is designed for Registered users who have access to their Profile Page. There are four text input areas for email or username, current password and two new password areas which are used for verification purposes. There is button to submit password change and a "<" button which the users can click to be directed to the Main page. 
 
 
 ### Register Page
 ![Figure 5.5 Register Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Register%20Page.png)
 * Figure 5.5 Register Page
+
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Guest users can create a new account to log in to Cryptocurrency Price Predictor System using an email address, username and password. There are four text input areas for email, username, and two password areas which are used for verification purposes. There is a button to create account and a "<" button which the users can click to be directed to the Main page. 
 
 ### Profile Page
 ![Figure 5.6 Profile Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Profile%20Page.png)
 * Figure 5.6 Profile Page
+
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Registered users can see their account details such as username and email information. There is a button to change password which the users can click to be directed to the Change Password page, a collections button which the users can click to be directed to the Collections page and a Prefferred Currency dropdown menu which the users can click to select desired currency type displayed in the application. Lastly there is a "<" button which the users can click to be directed to the Main page.
 
 ### Coin Summary Page
 ![Figure 5.7 Coin Summary Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Coin%20Summary%20Page.png)
 * Figure 5.7 Coin Summary Page
+
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Coin Summary Page is only accessible to Registered users and it is very similar to Main page design in the sense that there can be a number of box designs which contain Current Value, Predicted Value and Combined Current/Predicted Value Graph for any selected cryptocurrency. Each value display and graph show dates which are clickable buttons that can be set to hours, days and weeks if desired. These box designs are also expandable, by clicking “+Add Widget” button, the user can choose to personalize their selected cryptocurrency box by adding features such as prediction accuracy or Actual vs. Predicted Price Overlay Graph. Lastly there is a "<" button which the users can click to be directed to the Main page.
 
 ### Coin Discussion Page
 ![Figure 5.8 Coin Discussion Page](https://github.com/turkanispak/CENG407_CryptoCast_Images/blob/main/Coin%20Discussion%20Page.png)
 * Figure 5.8 Coin Discussion Page
+
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Total number of members and online members are displayed under Coin Discussion Page header. Username and Post title is shown below Posts header for each post in a preview form. Each preview has a upvote and downvote counter which other users can vote on and a tag that categorizes each post such as “News” or “Discussion”.  Lastly there is a "<" button which the users can click to be directed to the Main page.
 
 # Process Design
