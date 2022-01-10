@@ -79,20 +79,20 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 # Process Design
 ## Use Cases
 ### Administrator Use Cases:
-| Use Case Name: Manage Users  |
-| ------------- |
-| Use Case Number: 1 | 
-| Actors: Administrator | 
-| Overview: This use case captures the process of creating, deleting, and managing users within the system. | 
-| Typical Flow Description:  | 
-| Precondition: 
-1. The User must not use an existing account email. | 
-| Postcondition: 
-1. A confirmation e-mail is sent to user by the system.  | 
-| 
-Alternative Flow Description: 
-1. The user can not register the system.
-2. The administrator can create user. | 
+| Use Case Name: | Manage Users  |
+| ------------- | ------------- |
+| Use Case Number: | 1 | 
+| Actors: | Administrator | 
+| Overview: | This use case captures the process of creating, deleting, and managing users within the system. | 
+| Typical Flow Description:  | |
+| Precondition: | |
+|1. The User must not use an existing account email. | 
+| Postcondition: | |
+|1. A confirmation e-mail is sent to user by the system.  | 
+ 
+| Alternative Flow Description: | |
+| 1. The user can not register the system. |
+| 2. The administrator can create user. | 
 
 
 Typical Flow Description: 
