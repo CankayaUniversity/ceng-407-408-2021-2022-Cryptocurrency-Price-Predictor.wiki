@@ -257,10 +257,14 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 There are 3 tables in the planned database of the system. The tables are User, Reading, Location and Reading Type. Their content is explained in their respective table definition sections.
 
 ## Table Definitions
-| Use Case Name: | Manage Favorites | 
-| ------------- | ------------- |
-| Use Case Number: | 5 | 
-| Actors: | User | 
-| Overview: | This use case captures the process of managing the system profile according to preferences. | 
-| Precondition: | The User must be registered. |
-| Postcondition: | The User should be notified about the coins in the collection. |
+
+### User
+| Field | Type | Decription |
+| ------------- | ------------- | ------------- |
+| ID | Integer | Auto generated positive integer id for table entry |
+| UserName | CharField | Username of the user |
+| Password | CharField | Password of the user |
+| Email | EmailField | Email of the user |
+| Name | CharField | First name of the user |
+| Surname | CharField | Last name of the user |
+| AuthorityLevel | Integer | Level of moderation authortiy of user (0 for regular user) |
