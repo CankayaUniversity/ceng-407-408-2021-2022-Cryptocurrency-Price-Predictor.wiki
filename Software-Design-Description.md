@@ -180,4 +180,65 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 2. The Administrator finds and deletes the duplicate data. |
 | 3. The Administrator saves the changes in database. |
 
+### User Use Cases:
+![User Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/wiki-images/UserUseCaseDiagram.PNG)
 
+| Use Case Name: | Access System |
+| ------------- | ------------- |
+| Use Case Number: | 3 | 
+| Actors: | User | 
+| Overview: | This use case captures the process of registering, logging in, changing password and other base actions the User can take within the system. | 
+| Precondition: | The User must not use an existing account email. |
+| Postcondition: | The User should access all pages within his/her permissions and navigate in system without any problem. |
+
+| Typical Flow Description:  |
+| ------------- |
+| 1. The User registers to system.|
+| 2. A confirmation email is sent to User. |
+| 3. The User can log in the system after confirming the email. |
+| 4. The User can change password. |
+
+| Alternative Flow Description: | 
+| ------------- |
+| 1. The User has already had an account. |
+| 2. The User can directly log in to system. |
+
+
+| Use Case Name: | Search Coin |
+| ------------- | ------------- |
+| Use Case Number: | 4 | 
+| Actors: | User | 
+| Overview: | This use case captures the process of searching and navigating through coin information within the system. | 
+| Precondition: | The User must be registered. |
+| Postcondition: | The User can display the information. |
+
+| Typical Flow Description:  |
+| ------------- |
+| 1. The User is in Coin Summary Page.|
+| 2. The User can see the details about the searched coin.|
+| 3. The User can view predicted price graphs about the searched coin.   |
+| 4. The User can jump to Coin Discussion page. |
+| 5. The User can create thread about the coin.  |
+| 6. The user can comment on an existing thread.  |
+
+| Alternative Flow Description: | 
+| ------------- |
+| 1. The User searches a coin. |
+| 2. The coin information does not exist within the system.|
+| 3. The User can make a request about a new coin.|
+
+| Use Case Name: | Manage Favorites |
+| ------------- | ------------- |
+| Use Case Number: | 5 | 
+| Actors: | User | 
+| Overview: | This use case captures the process of managing the system profile according to preferences. | 
+| Precondition: | The User must be registered. |
+| Postcondition: | The User should be notified about the coins in the collection. |
+
+| Typical Flow Description:  |
+| ------------- |
+| 1. The User is in Profile page.|
+| 2. The User can create a collection.|
+| 3. The User can add coins to the created collection.  |
+| 4. The System considers the coins within the collection as favorized. |
+| 5. The System makes suggestions according to coins in the collection.  |
