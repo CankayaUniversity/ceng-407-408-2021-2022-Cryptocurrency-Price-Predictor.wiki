@@ -138,7 +138,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 ### 6.1.1 Administrator Use Cases:
 ![Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/wiki-images/AdminUseCaseDiagram.PNG)
 
-**6.1.1.1.**
+#### 6.1.1.1.
 | Use Case Name: | Manage Users  |
 | ------------- | ------------- |
 | Use Case Number: | 1 | 
@@ -158,7 +158,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 1. The user can not register the system. |
 | 2. The administrator can create user. |
 
-**6.1.1.2.**
+#### 6.1.1.2.
 | Use Case Name: | Manage Data |
 | ------------- | ------------- |
 | Use Case Number: | 2 | 
@@ -183,7 +183,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 ### 6.1.2. User Use Cases:
 ![User Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/wiki-images/UserUseCaseDiagram.PNG)
 
-**6.1.2.1**
+#### 6.1.2.1
 | Use Case Name: | Access System |
 | ------------- | ------------- |
 | Use Case Number: | 3 | 
@@ -204,7 +204,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 1. The User has already had an account. |
 | 2. The User can directly log in to system. |
 
-**6.1.2.2**
+#### 6.1.2.2
 | Use Case Name: | Search Coin |
 | ------------- | ------------- |
 | Use Case Number: | 4 | 
@@ -228,7 +228,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 2. The coin information does not exist within the system.|
 | 3. The User can make a request about a new coin.|
 
-**6.1.2.3**
+#### 6.1.2.3
 | Use Case Name: | Manage Favorites |
 | ------------- | ------------- |
 | Use Case Number: | 5 | 
