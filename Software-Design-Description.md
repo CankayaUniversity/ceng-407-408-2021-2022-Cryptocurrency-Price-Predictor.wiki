@@ -268,3 +268,22 @@ There are 3 tables in the planned database of the system. The tables are User, R
 | Name | CharField | First name of the user |
 | Surname | CharField | Last name of the user |
 | AuthorityLevel | Integer | Level of moderation authortiy of user (0 for regular user) |
+
+### Message
+| Field | Type | Decription |
+| ------------- | ------------- | ------------- |
+| ID | Integer | Auto generated positive integer id for messages |
+| SenderId | Integer | Message's sender id number |
+| Date | DateTimeField | Messages's send date |
+| Topic | CharField | Message's topic |
+| Body | CharField | Body of message |
+
+### Coin
+| Field | Type | Decription |
+| ------------- | ------------- | ------------- |
+| ID | Integer | Auto generated positive integer id for coins |
+| Name | CharField | Coin name |
+| Price | Float | Price of the coin on the specified date |
+| Volume | Float | Volume of the coin on the specified date |
+| Change | Float | Change of the coin on the last 24 hours (with %) |
+| Date | DateTimeField | Messages's send date |
