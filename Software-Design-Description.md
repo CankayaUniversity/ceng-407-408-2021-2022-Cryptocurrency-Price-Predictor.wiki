@@ -136,6 +136,8 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 # Process Design
 ## Use Cases
 ### Administrator Use Cases:
+![Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/wiki-images/AdminUseCaseDiagram.PNG)
+
 | Use Case Name: | Manage Users  |
 | ------------- | ------------- |
 | Use Case Number: | 1 | 
@@ -157,7 +159,25 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 
 
 
+| Use Case Name: | Manage Data |
+| ------------- | ------------- |
+| Use Case Number: | 2 | 
+| Actors: | Administrator | 
+| Overview: | This use case captures the process of creating, updating and deleting data within the system in order to make predictions. | 
+| Precondition: | The data must not duplicate |
+| Postcondition: | The result of the data entry must affect the system behavior positively. |
 
+| Typical Flow Description:  |
+| ------------- |
+| 1. The Administrator can upload new coin data to system.  |
+| 2. The Administrator can change the existing coin data. |
+| 3. The Administrator can delete coin data. |
+| 4. The Administrator saves the changes in database. |
 
+| Alternative Flow Description: | 
+| ------------- |
+| 1. The data is duplicated. |
+| 2. The Administrator finds and deletes the duplicate data. |
+| 3. The Administrator saves the changes in database. |
 
 
