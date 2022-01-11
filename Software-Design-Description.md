@@ -133,11 +133,12 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 
 The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the top of the page. Total number of members and online members are displayed under Coin Discussion Page header. Username and Post title is shown below Posts header for each post in a preview form. Each preview has a upvote and downvote counter which other users can vote on and a tag that categorizes each post such as “News” or “Discussion”.  Lastly there is a "<" button which the users can click to be directed to the Main page.
 
-# Process Design
-## Use Cases
-### Administrator Use Cases:
+# 6. Process Design
+## 6.1 Use Cases
+### 6.1.1 Administrator Use Cases:
 ![Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/wiki-images/AdminUseCaseDiagram.PNG)
 
+**6.1.1.1.**
 | Use Case Name: | Manage Users  |
 | ------------- | ------------- |
 | Use Case Number: | 1 | 
@@ -157,8 +158,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 1. The user can not register the system. |
 | 2. The administrator can create user. |
 
-
-
+**6.1.1.2.**
 | Use Case Name: | Manage Data |
 | ------------- | ------------- |
 | Use Case Number: | 2 | 
@@ -180,9 +180,10 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 2. The Administrator finds and deletes the duplicate data. |
 | 3. The Administrator saves the changes in database. |
 
-### User Use Cases:
+### 6.1.2. User Use Cases:
 ![User Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/wiki-images/UserUseCaseDiagram.PNG)
 
+**6.1.2.1**
 | Use Case Name: | Access System |
 | ------------- | ------------- |
 | Use Case Number: | 3 | 
@@ -203,7 +204,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 1. The User has already had an account. |
 | 2. The User can directly log in to system. |
 
-
+**6.1.2.2**
 | Use Case Name: | Search Coin |
 | ------------- | ------------- |
 | Use Case Number: | 4 | 
@@ -227,6 +228,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 2. The coin information does not exist within the system.|
 | 3. The User can make a request about a new coin.|
 
+**6.1.2.3**
 | Use Case Name: | Manage Favorites |
 | ------------- | ------------- |
 | Use Case Number: | 5 | 
