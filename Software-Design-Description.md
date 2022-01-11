@@ -137,7 +137,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 ## 6.1 Use Cases
 ### 6.1.1 Administrator Use Cases:
 ![Administrator Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/wiki-images/AdminUseCaseDiagram.PNG)
-* Use Case Diagram
+* Use Case Diagram 1
 
 ### 6.1.1.1.
 | Use Case Name: | Manage Users  |
@@ -183,7 +183,7 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 
 ### 6.1.2. User Use Cases:
 ![User Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/wiki-images/UserUseCaseDiagram.PNG)
-* Use Case Diagram
+* Use Case Diagram 2
 
 ### 6.1.2.1
 | Use Case Name: | Access System |
