@@ -252,3 +252,15 @@ The Cryptocurrency Price Predictor System logo "CryptoCast" is displayed at the 
 | 3. The User can add coins to the created collection.  |
 | 4. The System considers the coins within the collection as favorized. |
 | 5. The System makes suggestions according to coins in the collection.  |
+
+# Database Design
+There are 3 tables in the planned database of the system. The tables are User, Reading, Location and Reading Type. Their content is explained in their respective table definition sections.
+
+## Table Definitions
+| Use Case Name: | Manage Favorites | 
+| ------------- | ------------- |
+| Use Case Number: | 5 | 
+| Actors: | User | 
+| Overview: | This use case captures the process of managing the system profile according to preferences. | 
+| Precondition: | The User must be registered. |
+| Postcondition: | The User should be notified about the coins in the collection. |
