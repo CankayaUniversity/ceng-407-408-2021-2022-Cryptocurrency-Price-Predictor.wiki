@@ -25,12 +25,12 @@ The scope of this document is to provide in-depth details about the essential co
 | SQL | Structured Query Language |
 
 ## Overview
-* “Design Considerations” section covers the tools used for this project and explains the motive behind their selection.
-* “Architecture” section presents software and hardware architecture diagrams which describes the project.
-* “System Interfaces” section gives information about the database and application framework. 
-* “User Interface Design” section presents figures and comments about GUI design used in the project.
-* “Process Design” section explains use cases and sequence diagrams for each type of user.
-* “Database Design” section presents an ER diagram of the database and table of field explanations which gives a more detailed information about the database relations used in this project. 
+* “Design Considerations” subsection covers the tools used for this project and explains the motive behind their selection.
+* “Architecture” subsection presents software and hardware architecture diagrams which describes the project.
+* “System Interfaces” subsection gives information about the database and application framework. 
+* “User Interface Design” sybsection presents figures and comments about GUI design used in the project.
+* “Process Design” subsection explains use cases and sequence diagrams for each type of user.
+* “Database Design” subsection presents an ER diagram of the database and table of field explanations which gives a more detailed information about the database relations used in this project. 
 
 # 2. Design Considerations
 ## Approach
