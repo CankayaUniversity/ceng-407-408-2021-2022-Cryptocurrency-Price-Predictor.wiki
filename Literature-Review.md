@@ -26,7 +26,7 @@ The primary dataset consists of the price of Bitcoin sampled for the time period
 ## Cryptocurrency Price Prediction
 This section covers the models, tools and frameworks which will be used for predicting cryptocurrency prices.
 ### Recurrent Neural Network (RNN)
-RNN is a neural network algorithm suitable for time series modeling. Normally it keeps details of state in a hidden state. The previously hidden state is used to calculate the current state and use the current hidden state to calculate the next state. RNN is suitable for sequence data or series time data, but it has a problem with long-term dependency data which cause vanishing gradient.
+RNN algorithm is categorized under neural network algorithms and it is best suited for time series modeling. RNN algorithm works by keeping the state details hidden. At each state, previously hidden state is used to calculate the current state. RNN works well with time series or sequence data. On the other hand, it is problematic with long-term dependency data which it causes the vanishing gradient.
 ### Long Short-Term Memory (LSTM)
 LSTM is similar to RNN, with the distinction that RNN are supersets of MLP and LSTM are supersets of recurrently connected subnets also known as memory blocks. LSTM networks remember information for long periods of time to avoid the long-term dependency problem therefore they are the most used  neural network model for sequence learning. The cell state and hidden state collect and send data to be processed in the next state where input-output and forget gates pass the data depending on priority.
 
