@@ -55,15 +55,15 @@ The first page will welcome the user to the application and display widgets for 
 ## 5.2. Login Page
 The login page should provide two text fields, one for username and one for password. In the case of mismatch between username and password system should notify the user. Users that have not yet registered cannot log in. They must use register page to create an account for the application. If the user forgot their password, they should use forgot password button which redirects to password reset page.
 ## 5.3. Register Page
-In this page, the user can register by filling the required information which are email address, username, and password. After filling in the required information, the user can continue and register to the application.
-Password Reset Page
+The user registers to the system by filling the required information which is designated as email address, username, and password. After entering this information, the user clicks the register button to continue to the application.
+## 5.4. Password Reset Page
 In this page the user will enter their registered email. Then they the system will send a password reset email link which will direct to this change password page.
-## 5.4. Change Password Page
+## 5.5. Change Password Page
 This page can be accessed from password reset email link. The page provides two text fields, one for new password and one for verifying the new password. After changing the password, the user can activate their account with the new password.
-## 5.5. Coin Summary Page
+## 5.6. Coin Summary Page
 This page uses visualization tools to provide time versus predicted price graph of selected cryptocoin. The time axis of the graph can be selected to display prediction values ranging between 1 hour and 1 month. Actual price and previously predicted price may be displayed as an overlay graph to inform the user about the prediction accuracy. 
-## 5.6. Coin Discussion Page
+## 5.7. Coin Discussion Page
 This page allows registered users create threads about specified cryptocoin and which the users can share their comments and insights. The comments may be upvoted/downvoted or replied. Highest upvoted comments will be displayed at the top of the thread.
-## 5.7. Profile Page
+## 5.8. Profile Page
 The profile page will display account information such as name and e-mail. In addition to this user can create and manage collections which contains their favorite/selected cryptocoins. 
 
