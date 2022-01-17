@@ -4,4 +4,4 @@
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki/Software-Requirements-Specification)
 * [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki/Software-Design-Description)
 * [Project Web Site](https://cryptcurrencypredict.wixsite.com/home)
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/project-report/CENG407%20Project%20Report.pdf)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/blob/main/project-report/CENG407_Project_Report.pdf)
