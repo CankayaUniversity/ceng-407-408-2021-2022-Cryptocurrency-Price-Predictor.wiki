@@ -1,6 +1,7 @@
 # Welcome to the Cryptocurrency Price Predictor Project
 ## Advisor
 Prof. Dr. Hasan OĞUL
+Dr. Uğur SOPAOĞLU
 
 ## Team Members:
 * 201726061 [Ece PULAT](https://github.com/ecepulat)
