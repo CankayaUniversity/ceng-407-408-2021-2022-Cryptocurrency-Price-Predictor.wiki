@@ -1,4 +1,4 @@
-# Welcome to the Cryptocurrency Price Predictor Project
+# Welcome to the Cryptocurrency Price Change Predictor Project
 ## Advisors
 Prof. Dr. Hasan OĞUL
 <br/>
