@@ -1,6 +1,8 @@
 # Abstract
 The aim of "Cryptocurrency Price Change Predictor" project is to design an application which can predict decrease and increase on cryptocurrency by using candlestick, technical indicators and machine learning algorithms. Different machine learning algorithms and hybrid models will be studied to develop an accurate prediction algorithm. Afterwards, a mobile and/or a web application will be developed to provide prediction information by means of data visualization. Application user will be able to see the time-based prediction graph of a selected cryptocurrency as well as the prediction’s accuracy. As a result, this project aims to yield a cryptocurrency price increase and decrease prediction application which can help users make more informed decisions concerning the market.
-Key Words: Cryptocurrency, Bitcoin, Technical Indicators, Machine Learning
+
+Key Words: Cryptocurrency, Bitcoin, Technical Indicators, Machine Learning.
+
 # Introduction
 In 2021, the cryptocurrency market is worth over 3 trillion dollars with around 6000 different types of crypto coins. Ever since the first decentralized cryptocurrency, Bitcoin, emerged in 2009 the cryptocurrency market had an extremely volatile but nonetheless increasing growth. First transaction with a cryptocurrency was swapping two pizzas for 10000 Bitcoins which is now worth more than 100 million dollars. People did not really think that an invention such as this would have such magnitude in the world of economy.
  
