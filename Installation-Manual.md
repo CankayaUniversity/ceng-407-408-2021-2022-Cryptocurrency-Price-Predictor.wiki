@@ -13,3 +13,15 @@
 3. Create a Web Page under Web Pages folder
 4. Right click on web page you created before and click Explore
 5. Paste documents you will take from API with using Visual Studio 2022 Publish option. We will explain that in after step.
+
+## API Installation:
+1. You should open API project in Visual Studio 2022
+2. open “appsettings.json”
+3. Enter information like;
+![API_appsettings](https://user-images.githubusercontent.com/47689522/170584910-08a02abf-757e-4ffc-abc7-aab644de78d7.png)
+4. This code has a code-first data base, so you don’t need any data base in server computer.
+5. After DB integration you should publish the API. Right click on solution which has a name the project in solution explorer.
+6. Click the “Publish…” button and copy all things from the opened window. 
+
+
+
