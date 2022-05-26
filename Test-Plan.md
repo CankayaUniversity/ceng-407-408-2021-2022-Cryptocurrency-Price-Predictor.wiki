@@ -156,15 +156,15 @@ List of all related test cases for given features are presented here.
 
 | ID | Priority | Date Run | Result| Explanation|
 | ------------- | ------------- |------------- | ------------- |
-| 3.1.1 | M | 25.05.2022  | Pass
-| 3.1.2 | M | 25.05.2022  | Pass
-| 3.1.3 | L | 25.05.2022  | Pass
-| 3.1.4 | H | 25.05.2022  | Pass
-| 3.1.5 | H | 25.05.2022  | Pass
-| 3.1.6 | M | 25.05.2022  | Pass
-| 3.2.1 | M | 25.05.2022  | Pass
-| 3.2.2 | H | 25.05.2022  | Pass
-| 3.2.3 | L | 25.05.2022  | Pass
+| 3.1.1 | M | 25.05.2022  | Pass | User registered in |
+| 3.1.2 | M | 25.05.2022  | Pass | User logged in |
+| 3.1.3 | L | 25.05.2022  | Pass | Password changed
+| 3.1.4 | H | 25.05.2022  | Pass | OHLC Data Displayed |
+| 3.1.5 | H | 25.05.2022  | Pass | Arrows Displayed |
+| 3.1.6 | M | 25.05.2022  | Pass | Crypto Currencies Listed |
+| 3.2.1 | M | 25.05.2022  | Pass | Accuracy Value Computed |
+| 3.2.2 | H | 25.05.2022  | Pass | Automatic Model Training at 3:00 AM Istanbul (GMT+03) |
+| 3.2.3 | L | 25.05.2022  | Pass | Prediction Process Under 15 mins. |
 
 # 6. Summary of Test Result
 
