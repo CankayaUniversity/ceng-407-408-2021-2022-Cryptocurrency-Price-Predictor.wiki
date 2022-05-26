@@ -34,11 +34,17 @@ python get-pip.py
 * To run PIP from any location, you need to add it to Windows environment variables to avoid getting the "not on PATH" error. To do so, follow the steps outlined below:
 1. Open the System and Security window by searching for it in the Control Plane.
 2. Navigate to System settings.
+
 ![ml_pic1](https://user-images.githubusercontent.com/47689522/170585535-fa5ccbd3-1260-4483-8faa-9b2eed3bf4f2.png)
+
 3. Then, select Advanced system settings.
+
 ![ml_pic2](https://user-images.githubusercontent.com/47689522/170585620-03b4c2f8-133b-4493-aa37-e2f28e73b807.png)
+
 4. Open the Environment Variables and double-click on the Path variable in the System Variables.
+
 ![ml_pic3](https://user-images.githubusercontent.com/47689522/170585663-522924c6-c44e-4958-aca5-0e4ad2833002.png)
+
 5. Next, select New and add the directory where you installed PIP.
 6. Click OK to save the changes.
 
@@ -57,7 +63,7 @@ To download Ta-lib library for indicators:
 3. Go on cmd and in the same directory (...\Python\Python35\Scripts) execute the following command:
 ** pip install TA_Lib-0.4.17-cp35-cp35m-win_amd64.whl
 
-###Run The Script
+### Run The Script
 * Save the script under the same directory you install the libraries (for ex C:\User\uname)
 * Open command prompt and enter:
 * python run.py 
