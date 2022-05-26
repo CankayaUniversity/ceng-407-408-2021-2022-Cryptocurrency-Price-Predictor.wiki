@@ -49,6 +49,6 @@ List of crypto currencies and their values. It is also button connect to Crypto 
 
 # 3. Item Pass/Fail Criteria
 ## 3.1 Exit Criteria
-• 100% of the test cases are executed
-• 100% of the test cases passed
-• All High and Medium Priority test cases passed
+* 100% of the test cases are executed
+* 100% of the test cases passed
+* All High and Medium Priority test cases passed
