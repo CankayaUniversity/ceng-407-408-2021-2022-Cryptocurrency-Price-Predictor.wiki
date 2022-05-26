@@ -1,9 +1,9 @@
 # 1. Introduction
 ## Purpose
-The purpose of this document is to describe the Cryptocurrency Price Predictor System application which is named “CryptoCast”. Main purpose of this application is to provide time series forecasting for a selected cryptocurrency. Therefore, “CryptoCast” application is developed for users who want to get predicted price information about of cryptocoins. The user will also be able to register and build profile in which they can track multiple types of cryptocoins and discuss topics based on the current cryptocoin market.
+The purpose of this document is to describe the Cryptocurrency Price Change Predictor System application which is named “CryptoCast”. Main purpose of this application is to provide classification or regression for a selected cryptocurrency. Therefore, “CryptoCast” application is developed for users who want to get predicted price change information about of cryptocoins. The user will also be able to register and build profile in which they can track multiple types of cryptocoins and discuss topics based on the current cryptocoin market.
 
 ## Scope
-The scope of this document is to provide in-depth details about the essential components of the Cryptocurrency Price Predictor System. This documents consists of Cryptocurrency Price Predictor System design principles and its specifications, application functionalities and meanings. This document will adhere to definitions declared in SRS document.
+The scope of this document is to provide in-depth details about the essential components of the Cryptocurrency Price Change Predictor System. This documents consists of Cryptocurrency Price Change Predictor System design principles and its specifications, application functionalities and meanings. This document will adhere to definitions declared in SRS document.
 
 ## Glossary
 | Term | Definition |
