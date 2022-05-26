@@ -86,3 +86,6 @@ List of all related test cases for given features are presented here.
 | 4.2.2 |   | L | Recorded prediction process runtime is recorded to be under 15 minutes.  |
 
 # 5. Detailed Test Cases
+| ID | 1.1|
+| ------------- | ------------- |
+| Purpose | Register in to the system. |
