@@ -59,6 +59,7 @@ In a Flutter application, widgets are the most significant components. Because u
 
 # References
 [1] Chen, Narwal & Schultz. Predicting Price Changes in Ethereum. Stanford University.
+
 [2] Phaladisailoed, T., & Numnonda, T. (2018, July). Machine learning models comparison for bitcoin price prediction. In 2018 10th International Conference on Information Technology and Electrical Engineering (ICITEE) (pp. 506-511). IEEE.
 
 [3] Spilak, Bruno. (2018). Deep Neural Networks for Cryptocurrencies Price prediction. 
