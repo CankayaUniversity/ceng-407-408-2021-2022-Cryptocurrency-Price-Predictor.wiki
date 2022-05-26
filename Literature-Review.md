@@ -48,14 +48,8 @@ For this project, we decided to use the Python programming language for implemen
 
  For data visualization, we will utilize the Recat.js package.React.js is an open-source javascript library that is simple to use. React and React-Native may also be used to create mobile apps.React.js is a multi-purpose library. It saves time, it's a fantasy mobile app, it's high, and it's unemployed. It is faster and has a more current user base. This is how we decided on this library for data visualization.We used Xampp to migrate from local server to live server. We prefer Xamppi because it is a software package for setting up a PHP development environment for web services by providing all the necessary software components. We used phpMyAdmin, an open source tool written in PHP, to create the user dataset.
 
-### Flutter
-Flutter is a cross-platform framework aimed at creating high-performance mobile apps. Google released Flutter to the public in 2016. Flutter apps are not only compatible with Android and iOS, but Fuschia, Google's next-generation operating system, has chosen Flutter as its application-level framework.Flutter is unlike anything other. Flutter draws every view component using its own high-performance rendering engine, rather than using web views or depending on the device's OEM widgets. Because of this, it is possible to create apps that are as high-performance as native programs[4]. The engine's C/C++ code is built with the NDK for Android and LLVM for iOS, respectively, and any Dart code is AOT-converted into native code during compilation. Flutter allows for stateful hot-reloading while developing, which is a key aspect in shortening the development time. Stateful hot-reload is achieved by injecting new source code into the running Dart VM without affecting the application's inner structure, preserving all transitions and actions.
-
-### Dart
-Dart is used to write all apps in Flutter. Dart is a Google-developed and-maintained programming language. It's frequently used at Google, and it's been shown to be capable of developing large web applications like AdWords.Dart was created to be a replacement for and successor to JavaScript. As a result, it incorporates the majority of the essential features of JavaScript's next standard (ES7), such as the keywords "async" and "await." Dart, on the other hand, features a Java-like syntax to appeal to those who are unfamiliar with JavaScript. The view tree in the Flutter application is refreshed on every new frame, similar to other systems that use reactive views. This action has the disadvantage of causing the creation of a large number of objects that may only exist for one frame. With the aid of "Generational Garbage Collection," Dart, as a contemporary programming language, is optimized to handle this issue in memory.[5]
-
-### Widget
-In a Flutter application, widgets are the most significant components. Because users see and feel widgets immediately, they must be appealing and sensible. Widgets not only control and influence how views operate, but they also manage and respond to user input. As a result, Widgets must execute quickly, including rendering and animating. Rather of leveraging OEM widgets, like React Native does, the Flutter team opts to create their own. As a result, Flutter, as a platform, has control over when and how widgets are rendered. Flutter, in a sense, shifts the widgets and renderer from the system to the application, making them more flexible and expandable [6]. However, including the widgets and renderer within the program increases its size.
+### Android Studio
+Android Studio is an open source mobile application development application developed by Google. It includes an interface creation and editing ecosystem in itself. With this interface tool, you can create your own custom interfaces, add existing or external media tools and icons. Android Studio, which also includes a device emulator in itself, greatly accelerates real-time debug and execution processes. The emulator feature, which includes many brands and models on the market, offers you everything you can do on a physical phone, from camera to screen rotation. It also provides 100% support for test-driven development with the already available test codes and rapid test facilities. Using java as the primary language, android studio supports many software languages ​​supported by the android operating system with various tools. Even if an ios application cannot be developed with android studio, the transition to ios platform can be very fast and comfortable as it contains many features with ios' own language swift.
 
 # References
 [1] Chen, Narwal & Schultz. Predicting Price Changes in Ethereum. Stanford University.
@@ -65,15 +59,3 @@ In a Flutter application, widgets are the most significant components. Because u
 [3] Spilak, Bruno. (2018). Deep Neural Networks for Cryptocurrencies Price prediction. 
 
 [4] FORECASTING BITCOIN PRICES, João Filipe Batista Mendes. FORECASTING BITCOIN PRICES. Repositório do ISCTE-IUL. https://repositorio.iscte-iul.pt/bitstream/10071/19724/1/Master_Joao_Batista_Mendes.pdf
-
-[5] Flutter FAQ 
-URL:https://github.com/hemanthrajv/fludex 
-Accessed March 03, 2018
-
-[6] Allocation Profile 
-URL:https://dart-lang.github.io/observatory/allocation-profile.html
-Accessed September 03, 2017
-
-[6] What’s Revolutionary about Flutter
-URL:https://hackernoon.com/whats-revolutionary-about-flutter-946915b09514
-Accessed September 03, 2017
