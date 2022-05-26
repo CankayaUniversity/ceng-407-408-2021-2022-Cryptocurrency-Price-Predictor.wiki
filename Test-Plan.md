@@ -109,3 +109,25 @@ List of all related test cases for given features are presented here.
 | Setup | Sign into system. |
 | Procedure | Enter valid and matched username, e-mail and password. |
 | Clean Up | - |
+
+| ID | 1.3 |
+| ------------- | ------------- |
+| Purpose | Reset password. |
+| Requirements | - |
+| Priority | L |
+| Estimated Time Needed | 1 min |
+| Dependency | E-mail or username entered by user should exist and valid. |
+| Setup | Reset password. |
+| Procedure | User will fill “e-mail or username” part and click reset password button. |
+| Clean Up | - |
+
+| ID | 1.4 |
+| ------------- | ------------- |
+| Purpose | Display crypto currencies’ OHCL values with candles. |
+| Requirements | - |
+| Priority | H |
+| Estimated Time Needed | 1 min |
+| Dependency | - |
+| Setup | Display OHCL values. |
+| Procedure | Application should have internet connection. |
+| Clean Up | - |
