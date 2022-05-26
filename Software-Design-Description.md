@@ -8,21 +8,19 @@ The scope of this document is to provide in-depth details about the essential co
 ## Glossary
 | Term | Definition |
 | --- | --- |
-| ROI | Return On Investment |
-| RNN | Recurrent Neural Network |
-| LSTM | Long Short-Term Memory |
-| GRU | Gated Recurrent Unit |
-| HMM | Hidden Markov Models |
-| GUI | Graphical User Interface |
 | API | Application Programming Interface |
 | CUDA | Compute Unified Device Architecture |
+| GUI | Graphical User Interface |
 | GPU | Graphics Processing Unit |
 | HTML | Hypertext Markup Language |
 | IEEE | Institute of Electrical and Electronics Engineers |
 | ML | Machine Learning |
 | OS | Operating System |
 | REST | Representational State Transfer |
+| ROI | Return On Investment |
 | SQL | Structured Query Language |
+| SVM | Support Vector Machine |
+
 
 ## Overview
 * “Design Considerations” subsection covers the tools used for this project and explains the motive behind their selection.
