@@ -28,8 +28,7 @@ This thesis [4] presents the accuracy performance comparison of two Bitcoin pric
 # Proposed System
 The Cryptocurrency Price Predictor project will consist of two parts. The first part will be responsible predicting the cryptocurrency prices using machine learning, based on the dataset. The second part will be responsible for providing prediction information by means of data visualization on an application.
 ## Dataset
-The primary dataset consists of the price of Bitcoin sampled for the time period of November 2015 to present day which is May 2022, with daily updates of OHLC (Open, High, Low, Close) and Technical Indicators more specifically as Simple Moving Average (SMA), Exponential Moving Average (EMA) and Average Directional Movement (ADX) Trending Indicators. The dataset is provided in .csv format.
-## Cryptocurrency Price Prediction
+The primary dataset consists of the price of Bitcoin sampled for the time period of November 2015 to present day which is May 2022, with daily updates of OHLC (Open, High, Low, Close) and Trending Technical Indicators more specifically as Simple Moving Average (SMA), Exponential Moving Average (EMA) and Average Directional Movement (ADX). The dataset is obtained from Yahoo Finance's Python module yfinance daily.
 This section covers the models, tools and frameworks which will be used for predicting cryptocurrency prices.
 ### Recurrent Neural Network (RNN)
 RNN algorithm is categorized under neural network algorithms and it is best suited for time series modeling. RNN algorithm works by keeping the state details hidden. At each state, previously hidden state is used to calculate the current state. RNN works well with time series or sequence data. On the other hand, it is problematic with long-term dependency data which it causes the vanishing gradient.
