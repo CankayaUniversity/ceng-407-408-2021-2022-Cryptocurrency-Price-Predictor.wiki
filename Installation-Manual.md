@@ -23,5 +23,4 @@
 5. After DB integration you should publish the API. Right click on solution which has a name the project in solution explorer.
 6. Click the “Publish…” button and copy all things from the opened window. 
 
-
-
+## ML Model Installation:
