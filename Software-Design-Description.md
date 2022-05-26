@@ -61,6 +61,8 @@ The scope of this document is to provide in-depth details about the essential co
 •	TCP/IP stands for Transmission Control Protocol/Internet Protocol. HyperText Transfer Protocol (HTTP, default port=80) will be used for communication between the web server and the client at the highest level.
 
 •	We'll use the Recat.js library for data visualization.
+
+•	We'll use Android Studio and Java for Android Display Application
 ## Constraints
 There is no constriction.
 ## Assumptions and Dependencies
