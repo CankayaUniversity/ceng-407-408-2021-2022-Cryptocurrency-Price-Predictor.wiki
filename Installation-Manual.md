@@ -24,5 +24,5 @@
 6. Click the “Publish…” button and copy all things from the opened window. 
 
 ## ML Model Installation:
-Download Python 3.10 https://www.python.org/downloads/
-Download pip for Windows
+* Download Python 3.10 https://www.python.org/downloads/
+* Download pip for Windows
