@@ -82,13 +82,13 @@ List of all related test cases for given features are presented here.
 
 | TC ID | Requirements | Priority |  Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
-| 4.2.1 |   | H | After the prediction process accuracy value is computed. |
+| 4.2.1 |   | M | After the prediction process accuracy value is computed. |
 | 4.2.2 |   | H | Prediction process runs at local host at exactly 3:00 AM Istanbul (GMT+03).  |
 | 4.2.2 |   | L | Recorded prediction process runtime is recorded to be under 15 minutes.  |
 
 # 5. Detailed Test Cases
 
-| ID | 1.1|
+| ID | 3.1.1|
 | ------------- | ------------- |
 | Purpose | Register into the system. |
 | Requirements | - |
@@ -99,7 +99,7 @@ List of all related test cases for given features are presented here.
 | Procedure | Enter valid username, mail and password. |
 | Clean Up | - |
 
-| ID | 1.2|
+| ID | 3.1.2|
 | ------------- | ------------- |
 | Purpose | Login into the system. |
 | Requirements | - |
@@ -110,7 +110,7 @@ List of all related test cases for given features are presented here.
 | Procedure | Enter valid and matched username, e-mail and password. |
 | Clean Up | - |
 
-| ID | 1.3 |
+| ID | 3.1.3 |
 | ------------- | ------------- |
 | Purpose | Reset password. |
 | Requirements | - |
@@ -121,7 +121,7 @@ List of all related test cases for given features are presented here.
 | Procedure | User will fill “e-mail or username” part and click reset password button. |
 | Clean Up | - |
 
-| ID | 1.4 |
+| ID | 3.1.4 |
 | ------------- | ------------- |
 | Purpose | Display crypto currencies’ OHCL values with candles. |
 | Requirements | - |
@@ -131,3 +131,46 @@ List of all related test cases for given features are presented here.
 | Setup | Display OHCL values. |
 | Procedure | Application should have internet connection. |
 | Clean Up | - |
+
+| ID | 3.1.5 |
+| ------------- | ------------- |
+| Purpose | Display prediction arrows. |
+| Requirements | - |
+| Priority | H |
+| Estimated Time Needed | 1 min |
+| Dependency | Application should have internet connection. |
+| Setup | Display predict result with green and red arrows. |
+| Procedure | - |
+| Clean Up | - |
+
+| ID | 3.1.6 |
+| ------------- | ------------- |
+| Purpose | List of crypto currencies. |
+| Requirements | - |
+| Priority | M |
+| Estimated Time Needed | 1 min |
+| Dependency | Application should have internet connection. |
+| Setup | Display crypto currencies’ values and dates. |
+| Procedure | - |
+| Clean Up | - |
+
+| ID | Priority | Date Run | Result| Explanation|
+| ------------- | ------------- |------------- | ------------- |
+| 3.1.1 | M | 25.05.2022  | Pass
+| 3.1.2 | M | 25.05.2022  | Pass
+| 3.1.3 | L | 25.05.2022  | Pass
+| 3.1.4 | H | 25.05.2022  | Pass
+| 3.1.5 | H | 25.05.2022  | Pass
+| 3.1.6 | M | 25.05.2022  | Pass
+| 3.2.1 | M | 25.05.2022  | Pass
+| 3.2.2 | H | 25.05.2022  | Pass
+| 3.2.3 | L | 25.05.2022  | Pass
+
+# 6. Summary of Test Result
+
+| Priority | Numbers of TC’s | Executed| Passed |
+| ------------- | ------------- |------------- | ------------- |
+| H | 3 | 3 | 3 |
+| M | 4 | 4 | 4 |
+| L | 2 | 2 | 2 |
+| Total| 9 | 9 | 9 |
