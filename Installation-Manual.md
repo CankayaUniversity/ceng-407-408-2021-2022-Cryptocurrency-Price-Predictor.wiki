@@ -8,7 +8,7 @@
 6. Install MsSQL(optional)
 
 ## Preparation of Online API on IIS
-1.Open IIS, in Connections part which on left In IIS expand “Connections” and “Application Pools” and Create a new Application Pool.
+1. Open IIS, in Connections part which on left In IIS expand “Connections” and “Application Pools” and Create a new Application Pool.
 2. Create Web Pages folder under the Connections tab.
 3. Create a Web Page under Web Pages folder
 4. Right click on web page you created before and click Explore
