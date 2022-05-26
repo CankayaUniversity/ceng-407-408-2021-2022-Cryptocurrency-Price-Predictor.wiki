@@ -54,7 +54,7 @@ The scope of this document is to provide in-depth details about the essential co
 
 • For the created application, evaluation methods such as accuracy parameter, confusion matrix, autocorrelation function, enhanced Dickey-Fuller test for machine learning algorithms, and usability testing methods will be used to test the proposed methods and systems.
 ## Tools Used
-•	The system will use time series forecasting methods such as Recurrent Neural Networks (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Unit (GRU), and Hidden Markov Models to anticipate utilizing a web application and a native Android application (HMM).
+•	The system will use classifications methods such as AdaBoost, XGBoost, and Support Vector Machine(SVM) to anticipate utilizing a web application and a native Android application .
 
 •	A CUDA competent GPU is required for the server and application to produce predictions as rapidly as feasible.
 
