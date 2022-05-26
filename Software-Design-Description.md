@@ -40,7 +40,7 @@ The scope of this document is to provide in-depth details about the essential co
 
 • The data is available in.csv format.
 
-• Using libraries such as Scikit-learn, Tensorflow, and Keras, machine learning methods will be evaluated and compared using Coinmarketcap and Kaggle Cryptocurrency datasets.
+• Using libraries such as Scikit-learn, Pandas, and Seaborn, machine learning methods will be evaluated and compared using Coinmarketcap and Kaggle Cryptocurrency datasets and market data will be downloaded from YahooFinance daily.
 
 • Ensemble techniques will be investigated, which is a machine learning methodology that seeks to use many base models to build an ideal prediction model.
 
