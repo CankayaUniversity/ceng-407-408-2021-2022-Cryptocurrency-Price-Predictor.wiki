@@ -37,7 +37,7 @@ Adaptive Boosting is a boosting or decrease bias algorithm which are types of en
 Support Vector Machine or SVM for short, is a supervised machine learning algorithm which is most commonly used for classification challanges. SVM has advantage with a clear margin of separation among the data and it is effective in high dimensional spaces. On the other hand, SVM does not perform well when with large data sets because required training time increases as data size increases.
 
 ### Extreme Gradient Boosting (XGB)
-Hidden Markov Models (HMM) generate a sequence of observations using a sequence of internal hidden state. HMM are most commonly used to model time series data. This model is most commonly used in biological series but they can find applications in forecasting cryptocurrency prices as well. [3]
+XGBoost is a distributed gradient-boosted decision tree (GBDT) ensemble method which means it uses different feature selection methods with the same data. XGBoost has good performance on not too large data with subgroups and structured datasets with not too many features and it can handle over-fitting. Because of this, XGB has the best performance in real-world problems that involve classification and regression. XGBoost has poor performance on unstructured data and sensitive to outliers.
 
 ### Tools and Frameworks
 For this project, we decided to use the Python programming language for implementing machine learning algorithms. For the machine learning framework, we will use scikit-learn and/or Tensorflow.
