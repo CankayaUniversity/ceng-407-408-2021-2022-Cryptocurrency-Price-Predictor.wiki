@@ -79,6 +79,7 @@ System tests the accuracy value for price change prediction accuracy with total 
 Model shall be trained everyday with updated windows at 3:00 AM Istanbul (GMT+03). Training shall be completed within 15 minutes.
 ### 4.2.3. Test Cases
 List of all related test cases for given features are presented here.
+
 | TC ID | Requirements | Priority |  Scenario Description |
 | ------------- | ------------- | ------------- | ------------- |
 | 4.2.1 |   | H | After the prediction process accuracy value is computed. |
@@ -86,6 +87,25 @@ List of all related test cases for given features are presented here.
 | 4.2.2 |   | L | Recorded prediction process runtime is recorded to be under 15 minutes.  |
 
 # 5. Detailed Test Cases
+
 | ID | 1.1|
 | ------------- | ------------- |
-| Purpose | Register in to the system. |
+| Purpose | Register into the system. |
+| Requirements | - |
+| Priority | M |
+| Estimated Time Needed | 1 min |
+| Dependency | A valid user account. |
+| Setup | Register into system. |
+| Procedure | Enter valid username, mail and password. |
+| Clean Up | - |
+
+| ID | 1.2|
+| ------------- | ------------- |
+| Purpose | Login into the system. |
+| Requirements | - |
+| Priority | M |
+| Estimated Time Needed | 1 min |
+| Dependency | User account should exist. |
+| Setup | Sign into system. |
+| Procedure | Enter valid and matched username, e-mail and password. |
+| Clean Up | - |
