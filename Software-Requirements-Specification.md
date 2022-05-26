@@ -51,19 +51,15 @@ The web and mobile application developed will be accessible over any browsers th
 The default communication protocol for data transmission between server and the client is Transmission Control Protocol/ Internet Protocol (TCP/IP). At the upper-level HyperText Transfer Protocol (HTTP, default port=80) will be used for communication between the web server and client.
 # 5. Functional Requirements
 ## 5.1. Main Page
-The first page will welcome the user to the application and display widgets for the most popular cryptocoin price values and predicted price values within an hour, day and week. 
+The first page will welcome the user to the application and display widget for bitcoin price values and predicted price change direction for the day.
 ## 5.2. Login Page
 The login page should provide two text fields, one for username and one for password. In the case of mismatch between username and password system should notify the user. Users that have not yet registered cannot log in. They must use register page to create an account for the application. If the user forgot their password, they should use forgot password button which redirects to password reset page.
 ## 5.3. Register Page
 The user registers to the system by filling the required information which is designated as email address, username, and password. After entering this information, the user clicks the register button to continue to the application.
 ## 5.4. Password Reset Page
 In this page the user will enter their registered email. Then they the system will send a password reset email link which will direct to this change password page.
-## 5.5. Change Password Page
-This page can be accessed from password reset email link. The page provides two text fields, one for new password and one for verifying the new password. After changing the password, the user can activate their account with the new password.
-## 5.6. Coin Summary Page
-This page uses visualization tools to provide time versus predicted price graph of selected cryptocoin. The time axis of the graph can be selected to display prediction values ranging between 1 hour and 1 month. Actual price and previously predicted price may be displayed as an overlay graph to inform the user about the prediction accuracy. 
-## 5.7. Coin Discussion Page
-This page allows registered users create threads about specified cryptocoin and which the users can share their comments and insights. The comments may be upvoted/downvoted or replied. Highest upvoted comments will be displayed at the top of the thread.
-## 5.8. Profile Page
+## 5.5. Coin Summary Page
+This page uses visualization tools to provide time versus predicted price graph of selected cryptocoin. The time axis of the graph can be selected to display prediction values ranging between 1 hour and 1 month. Actual price and previously predicted price may be displayed as an overlay graph to inform the user about the prediction accuracy.
+## 5.6. Profile Page
 The profile page will display account information such as name and e-mail. In addition to this user can create and manage collections which contains their favorite/selected cryptocoins. 
 
