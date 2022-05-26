@@ -60,6 +60,8 @@ The user registers to the system by filling the required information which is de
 In this page the user will enter their registered email. Then they the system will send a password reset email link which will direct to this change password page.
 ## 5.5. Coin Summary Page
 This page uses visualization tools to provide time versus predicted price graph of selected cryptocoin. The time axis of the graph can be selected to display prediction values ranging between 1 hour and 1 month. Actual price and previously predicted price may be displayed as an overlay graph to inform the user about the prediction accuracy.
-## 5.6. Profile Page
+## 5.6. Coin Summary Page
+This page uses visualization tools to provide time versus predicted price graph of selected cryptocoin. The time axis of the graph can be selected to display prediction values ranging between 1 hour and 1 month. Actual price and previously predicted price may be displayed as an overlay graph to inform the user about the prediction accuracy. 
+## 5.7. Profile Page
 The profile page will display account information such as name and e-mail. In addition to this user can create and manage collections which contains their favorite/selected cryptocoins. 
 
