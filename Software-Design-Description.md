@@ -48,7 +48,7 @@ The scope of this document is to provide in-depth details about the essential co
 
 • For estimate, the ML with the best training and accuracy will be utilized.
 
-• An anticipated price chart of the selected currency vs time is generated using visualization tools. The user may see the actual price and the previously anticipated price as an overlay graph to see how accurate the forecast was.
+• An anticipated price chart of the selected currency vs time is generated using visualization tools. The user may see the actual price and the the predicted price change for the next day indicated by an arrow.
 
 • For the created application, evaluation methods such as accuracy parameter, confusion matrix, autocorrelation function, enhanced Dickey-Fuller test for machine learning algorithms, and usability testing methods will be used to test the proposed methods and systems.
 ## Tools Used
