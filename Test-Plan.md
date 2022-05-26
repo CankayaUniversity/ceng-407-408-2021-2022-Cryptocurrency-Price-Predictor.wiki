@@ -1,6 +1,7 @@
 # 1. Introduction
 ## 1.1 Version Control
 | Version Number | Description of Changes | Date |
+| ------------- | ------------- | ------------- |
 | 1.0 | First Version | May 2022 |
 
 ## 1.2 Overview
@@ -15,4 +16,5 @@ cases correspond to test plan.
 
 ## 1.4 Terminology
 | Acronym | Definition |
+| ------------- | ------------- |
 | GUI | Graphical User Interface (GUI) |
