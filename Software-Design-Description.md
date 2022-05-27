@@ -85,9 +85,8 @@ Cryptocurrency Price Predictor System is a mobile-based cryptocurrency price pre
 * “Main Page” interface consisting of price prediction data display for Guest and Registered Users to see.
 * “Login Page” interface consisting of username and password fields which Registered Users use to access their personalized profiles. 
 * “Register Page” interface consisting of email address, username, and password fields which allow Guest users to become Registered Users.
-* “Change Password Page” interface consisting of verification code and new password fields which allow Registered Users to change their existing password.
+* “Password Reset Page” interface consisting of verification code and new password fields which allow Registered Users to change their existing password.
 * “Coin Summary Page” interface consisting of visualization tools to display personalized time versus predicted price graph of selected cryptocurrencies for only Registered Users to see.
-* “Coin Discussion Page” interface consisting of create threads and view threads sections which allow only Registered Users to share their comments and insights about a specific cryptocurrency.
 * “Profile Page” interface consisting of name, email and collections sections for only Registered Users to see.
 ## Screen Definitions
 ### Main Page
