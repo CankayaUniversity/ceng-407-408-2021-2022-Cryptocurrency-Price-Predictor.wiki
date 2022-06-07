@@ -9,3 +9,4 @@
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki/Test-Plan)
 * [Installation Manual](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki/Installation-Manual)
 * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki/User-Manual)
+* [Results and Discussions](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Cryptocurrency-Price-Predictor/wiki/Results-and-Discussions)
